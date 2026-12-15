@@ -75,7 +75,9 @@ func (s *Store) LoadFile() (Config, error) {
 // the API key.
 func (s *Store) Save(cfg Config) error {
 	var buf bytes.Buffer
-	if err := toml.NewEncoder(&buf).Encode(cfg); err != nil {
+	enc := toml.NewEncoder(&buf)
+	enc.Indent = ""
+	if err := enc.Encode(cfg); err != nil {
 		return apperr.Wrap(apperr.KindConfig, err)
 	}
 	if err := fsutil.WriteFile(s.Path, buf.Bytes(), 0o600); err != nil {

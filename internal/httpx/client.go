@@ -30,6 +30,9 @@ type Options struct {
 	// HTTP_PROXY / HTTPS_PROXY / NO_PROXY environment variables.
 	Proxy     string
 	UserAgent string
+	// Base replaces the underlying transport (tests route requests to a fake
+	// server with it); Proxy is ignored when Base is set.
+	Base http.RoundTripper
 }
 
 // NewClient returns a client whose transport retries transient failures.
@@ -45,8 +48,12 @@ func NewClient(opts Options) (*http.Client, error) {
 		}
 		base.Proxy = http.ProxyURL(u)
 	}
+	var rt http.RoundTripper = base
+	if opts.Base != nil {
+		rt = opts.Base
+	}
 	return &http.Client{Transport: &RetryTransport{
-		Base:       base,
+		Base:       rt,
 		MaxRetries: defaultMaxRetries,
 		Timeout:    opts.Timeout,
 		UserAgent:  opts.UserAgent,
