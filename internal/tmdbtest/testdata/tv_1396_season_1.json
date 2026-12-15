@@ -1,0 +1,11 @@
+{
+  "poster_path": "/season1-default.jpg",
+  "images": {"posters": [{"file_path": "/season1-alt.jpg", "width": 1000, "vote_average": 9.0, "iso_639_1": "zh"}]},
+  "episodes": [
+    {"id": 62085, "name": "试播集", "overview": "沃尔特·怀特得知自己罹患癌症。", "episode_number": 1, "season_number": 1, "air_date": "2008-01-20", "still_path": "/s01e01.jpg", "vote_average": 8.0, "vote_count": 100, "runtime": 58,
+      "crew": [{"id": 66633, "name": "Vince Gilligan", "job": "Director"}, {"id": 66633, "name": "Vince Gilligan", "job": "Writer"}, {"id": 1, "name": "Someone", "job": "Producer"}],
+      "guest_stars": [{"id": 92495, "name": "John Koyama", "character": "Emilio", "order": 500, "profile_path": null}]},
+    {"id": 62086, "name": "猫在袋子里", "overview": "", "episode_number": 2, "season_number": 1, "air_date": "2008-01-27", "still_path": "/s01e02.jpg", "vote_average": 7.5, "vote_count": 80, "runtime": 48, "crew": [], "guest_stars": []},
+    {"id": 62087, "name": "第三集", "overview": "", "episode_number": 3, "season_number": 1, "air_date": "2008-02-10", "still_path": null, "vote_average": null, "vote_count": null, "runtime": 0, "crew": [], "guest_stars": []}
+  ]
+}
