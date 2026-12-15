@@ -9,7 +9,7 @@ description: 使用 mget 查询 TMDB，并为用户指定的本地电影或电�
 
 ## 准备
 
-- 用 `mget --help` 检查命令是否可用。若命令不存在且本仓库可用，可在仓库中运行 `cargo build --release`，再使用 `./target/release/mget`。不要为完成一次媒体整理而运行会使用 `sudo` 的 `install.sh`。
+- 用 `mget --help` 检查命令是否可用。若命令不存在且本仓库可用，可在仓库中运行 `make build`（或 `go build -o bin/mget ./cmd/mget`），再使用 `./bin/mget`。不要为完成一次媒体整理而运行会使用 `sudo` 的 `install.sh`。
 - 查询和抓取需要 TMDB API key。若尚未配置，请用户在本机设置 `TMDB_API_KEY`。不要索取、读取或回显密钥；`mget config list` 会遮蔽密钥，`mget config get tmdb.api_key` 和 `mget config set tmdb.api_key ...` 则可能将其显示在终端。
 
 ## 匹配条目

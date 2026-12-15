@@ -1,24 +1,24 @@
 # mget
 
-`mget` 是一个 Rust 命令行工具，用 TMDB 元数据为本地电影和电视剧生成 Emby/Kodi 可读取的 NFO 文件，并下载海报、背景图和剧集缩略图。
+`mget` 是一个 Go 命令行工具，用 TMDB 元数据为本地电影和电视剧生成 Emby/Kodi 可读取的 NFO 文件，并下载海报、背景图和剧集缩略图。
 
 ## 安装
 
-需要安装 Rust 和 Cargo。克隆仓库后可以构建并安装到 Cargo 的可执行文件目录：
+需要 Go 1.22 或更新版本。可以直接安装到 `$(go env GOPATH)/bin`：
+
+```sh
+go install github.com/0xtaichim/mget/cmd/mget@latest
+```
+
+也可以克隆仓库后构建，二进制文件位于 `bin/mget`：
 
 ```sh
 git clone https://github.com/0xtaichim/mget.git
 cd mget
-cargo install --path .
+make build
 ```
 
-也可以只构建程序，生成的二进制文件位于 `target/release/mget`：
-
-```sh
-cargo build --release
-```
-
-仓库提供的 `install.sh` 会构建 release 版本，并用 `sudo` 安装到 `/usr/local/bin/mget`。
+`make dist` 会交叉编译 Linux、macOS 和 Windows（amd64/arm64）的静态二进制到 `dist/`，可以直接复制到 NAS 等没有 Go 环境的机器上使用；CI 也会把这些二进制作为构建产物上传。仓库提供的 `install.sh` 会构建并用 `sudo` 安装到 `/usr/local/bin/mget`。
 
 ## 配置 TMDB
 
@@ -28,7 +28,7 @@ cargo build --release
 export TMDB_API_KEY="YOUR_TMDB_API_KEY"
 ```
 
-也可以用 `mget config set tmdb.api_key YOUR_TMDB_API_KEY` 保存到用户配置（输出中会遮蔽密钥）。v3 API key 和 v4 读取令牌（以 `eyJ` 开头）都可以使用。配置文件保存在操作系统的用户配置目录下（`mget config path` 可查看路径，Unix 上权限为 `600`），不需要放进媒体目录或仓库。`mget config list` 会隐藏 API key，`mget config get tmdb.api_key` 则会输出明文。
+也可以用 `mget config set tmdb.api_key YOUR_TMDB_API_KEY` 保存到用户配置（输出中会遮蔽密钥）。v3 API key 和 v4 读取令牌（以 `eyJ` 开头）都可以使用。配置文件保存在操作系统的用户配置目录下（`mget config path` 可查看路径，Unix 上权限为 `600`），不需要放进媒体目录或仓库；设置 `MGET_CONFIG` 环境变量可以改用其他路径。`mget config list` 会隐藏 API key，`mget config get tmdb.api_key` 则会输出明文。
 
 ## 搜索
 
@@ -83,7 +83,7 @@ mget fetch tv --id 123456 --output "/media/tv/Show Name" --season 1
 
 电视剧命令还支持 `--season NUMBER`，只处理指定季。`--dry-run` 仍会请求 TMDB 读取元数据。
 
-所有文件都先写入临时文件再原子替换，中断不会留下半截文件。`--format json` 输出 `files_written`、`files_skipped`、`errors`；`--dry-run` 时另有 `files_planned`。
+所有文件都先写入临时文件再原子替换，中断（包括 Ctrl-C）不会留下半截文件。`--format json` 输出 `files_written`、`files_skipped`、`errors`；`--dry-run` 时另有 `files_planned`。
 
 ## 退出码
 
@@ -91,7 +91,7 @@ mget fetch tv --id 123456 --output "/media/tv/Show Name" --season 1
 | --- | --- |
 | `0` | 成功 |
 | `1` | 未找到（搜索无结果、TMDB ID 不存在） |
-| `2` | 网络或 TMDB API 错误 |
+| `2` | 网络或 TMDB API 错误；命令行参数错误 |
 | `3` | 配置错误（如未设置 API key） |
 | `4` | 文件系统错误 |
 | `5` | 抓取完成但有部分文件失败（详见 `errors`） |
@@ -114,32 +114,41 @@ mget config list
 | `defaults.image_size` | `original` | 下载图片的尺寸 |
 | `defaults.image_language` | 未设置 | 图片语言偏好，可用逗号分隔多个语言代码 |
 | `defaults.overwrite` | `false` | 是否默认覆盖现有文件 |
-| `network.proxy` | 未设置 | HTTP/HTTPS 代理地址 |
+| `network.proxy` | 未设置 | HTTP/HTTPS 代理地址；未设置时使用 `HTTPS_PROXY` 等环境变量 |
 | `network.concurrent_downloads` | `4` | 并发图片下载数 |
-| `network.timeout` | `30` | 网络请求超时秒数 |
+| `network.timeout` | `30` | 单次网络请求超时秒数（失败重试各自计时） |
 
 单次命令传入的 `--lang`、`--image-size` 和 `--force` 会覆盖对应默认值。
 
-## 开发
+## Shell 补全
 
-AI 助手使用 `mget` 搜索资料并处理本地媒体文件的流程见 [SKILL.md](SKILL.md)。
+`mget completion bash|zsh|fish|powershell` 输出补全脚本，例如：
 
 ```sh
-cargo build
-cargo test
-cargo fmt --check
-cargo clippy --all-targets
+mget completion zsh > "${fpath[1]}/_mget"
+```
+
+## 开发
+
+AI 助手使用 `mget` 搜索资料并处理本地媒体文件的流程见 [SKILL.md](SKILL.md)；修改本仓库代码前请阅读 [AGENTS.md](AGENTS.md)，其中说明了架构、不可破坏的契约和常见改动的步骤。
+
+```sh
+make test     # 单元测试与端到端测试（离线）
+make check    # gofmt、go vet、staticcheck 与竞态检测，CI 执行同样的检查
+make golden   # 有意修改 NFO 输出后重新生成 golden 文件
 ```
 
 代码结构：
 
-| 模块 | 职责 |
+| 包 | 职责 |
 | --- | --- |
-| `cli` | 命令行参数定义 |
-| `commands/` | 各子命令的编排：`search`、`fetch`（电影/电视剧）、`config` |
-| `plan` | 收集待写文件，统一执行跳过判断、dry-run、NFO 写入与并发下载 |
-| `tmdb/` | TMDB 客户端、响应类型、图片选择 |
-| `nfo/` | NFO XML 生成 |
-| `media` | 本地剧集扫描与 Emby/Kodi 文件命名 |
-| `http` | 共享 HTTP 客户端与重试策略 |
-| `config`、`error`、`fsutil` | 配置、错误与退出码、原子写文件 |
+| `cmd/mget` | 程序入口与信号处理 |
+| `internal/cli` | cobra 命令树：参数解析、依赖组装、输出格式 |
+| `internal/fetch` | 根据 TMDB 数据与本地文件生成写入计划 |
+| `internal/plan` | 执行计划：跳过判断、dry-run、NFO 写入与并发下载 |
+| `internal/tmdb` | TMDB 客户端、响应类型、图片选择 |
+| `internal/nfo` | NFO XML 生成 |
+| `internal/media` | 本地剧集扫描与 Emby/Kodi 文件命名 |
+| `internal/httpx` | 共享 HTTP 客户端与重试策略 |
+| `internal/config`、`internal/apperr`、`internal/fsutil` | 配置、错误与退出码、原子写文件 |
+| `internal/tmdbtest` | 测试用 TMDB 响应样本与假服务器 |

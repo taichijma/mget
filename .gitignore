@@ -1,8 +1,9 @@
-# Rust / Cargo build artifacts
-/target/
-**/*.rs.bk
-
-# Keep Cargo.lock for this application (CLI) project.
+# Go build output
+/bin/
+/dist/
+*.test
+coverage.out
+*.prof
 
 # Local environment and secret files
 .env
@@ -14,14 +15,9 @@
 *.local.yml
 *.local.json
 
-# Coverage and profiling output
-/coverage/
-/tarpaulin-report.html
-*.profraw
-*.profdata
-
 # Editor and temporary files
 .idea/
+.vscode/
 *~
 *.swp
 *.swo
