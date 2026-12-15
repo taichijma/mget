@@ -11,7 +11,7 @@
 | `make test` | 运行全部单元测试和端到端测试（离线，不访问真实网络） |
 | `make race` | 带竞态检测运行测试 |
 | `make lint` | `gofmt` 检查、`go vet`、`staticcheck` |
-| `make check` | CI 实际执行的内容（`lint` + `race`），提交前运行 |
+| `make check` | `lint` + `race`，与 CI 的检查一致，提交前运行 |
 | `make golden` | 有意修改 NFO 输出后重新生成 golden 文件，并审阅 diff |
 | `make build` | 构建到 `bin/mget` |
 | `make dist` | 交叉编译 Linux/macOS/Windows 二进制到 `dist/` |
