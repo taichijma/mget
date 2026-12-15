@@ -47,20 +47,21 @@ func TestIsMediaFile(t *testing.T) {
 }
 
 func TestSidecarPaths(t *testing.T) {
-	m := filepath.FromSlash("/m/Movie (2024).mkv")
-	cases := map[string]string{
-		NFOPath(m):                          "/m/Movie (2024).nfo",
-		SidecarPath(m, "-clearlogo", "png"): "/m/Movie (2024)-clearlogo.png",
-		EpisodeThumbPath(m):                 "/m/Movie (2024).jpg",
-		NFOPath("/m/Show.S01E01.1080p.mkv"): "/m/Show.S01E01.1080p.nfo",
-		NFOPath("/m/noext"):                 "/m/noext.nfo",
-		SeasonPosterPath("/tv", 3):          "/tv/season03-poster.jpg",
-		SeasonPosterPath("/tv", 12):         "/tv/season12-poster.jpg",
-		SeasonPosterPath("/tv", 0):          "/tv/season-specials-poster.jpg",
+	p := filepath.FromSlash
+	m := p("/m/Movie (2024).mkv")
+	cases := []struct{ got, want string }{
+		{NFOPath(m), "/m/Movie (2024).nfo"},
+		{SidecarPath(m, "-clearlogo", "png"), "/m/Movie (2024)-clearlogo.png"},
+		{EpisodeThumbPath(m), "/m/Movie (2024).jpg"},
+		{NFOPath(p("/m/Show.S01E01.1080p.mkv")), "/m/Show.S01E01.1080p.nfo"},
+		{NFOPath(p("/m/noext")), "/m/noext.nfo"},
+		{SeasonPosterPath(p("/tv"), 3), "/tv/season03-poster.jpg"},
+		{SeasonPosterPath(p("/tv"), 12), "/tv/season12-poster.jpg"},
+		{SeasonPosterPath(p("/tv"), 0), "/tv/season-specials-poster.jpg"},
 	}
-	for got, want := range cases {
-		if got != filepath.FromSlash(want) {
-			t.Errorf("got %q, want %q", got, want)
+	for _, c := range cases {
+		if c.got != p(c.want) {
+			t.Errorf("got %q, want %q", c.got, p(c.want))
 		}
 	}
 }
