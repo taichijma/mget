@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<episodedetails>
+  <title>试播集</title>
+  <originaltitle>Pilot</originaltitle>
+  <showtitle>绝命毒师</showtitle>
+  <season>1</season>
+  <episode>1</episode>
+  <displayseason>1</displayseason>
+  <displayepisode>1</displayepisode>
+  <id>62085</id>
+  <uniqueid type="tmdb" default="true">62085</uniqueid>
+  <ratings>
+    <rating name="tmdb" default="true" max="10">
+      <value>8.0</value>
+      <votes>100</votes>
+    </rating>
+  </ratings>
+  <plot>沃尔特·怀特得知自己罹患癌症。</plot>
+  <runtime>58</runtime>
+  <thumb>https://image.tmdb.org/t/p/original/s01e01.jpg</thumb>
+  <premiered>2008-01-20</premiered>
+  <aired>2008-01-20</aired>
+  <studio>AMC</studio>
+  <studio>Sony Pictures Television Studios</studio>
+  <director tmdbid="66633">Vince Gilligan</director>
+  <credits tmdbid="66633">Vince Gilligan</credits>
+  <actor>
+    <name>Bryan Cranston</name>
+    <role>Walter White</role>
+    <thumb>https://image.tmdb.org/t/p/h632/bryan.jpg</thumb>
+    <profile>https://www.themoviedb.org/person/17419</profile>
+    <tmdbid>17419</tmdbid>
+    <order>0</order>
+  </actor>
+  <actor>
+    <name>John Koyama</name>
+    <role>Emilio</role>
+    <profile>https://www.themoviedb.org/person/92495</profile>
+    <tmdbid>92495</tmdbid>
+  </actor>
+  <dateadded>2024-02-28 17:01:01</dateadded>
+</episodedetails>

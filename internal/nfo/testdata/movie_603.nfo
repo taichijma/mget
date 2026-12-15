@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<movie>
+  <title>黑客帝国</title>
+  <originaltitle>The Matrix</originaltitle>
+  <tagline>欢迎来到真实的世界</tagline>
+  <outline>电脑黑客尼奥发现世界是虚拟的。他加入了反抗军！</outline>
+  <plot>电脑黑客尼奥发现世界是虚拟的。他加入了反抗军！真相令人震惊？最终他接受了自己的命运。</plot>
+  <uniqueid type="tmdb" default="true">603</uniqueid>
+  <uniqueid type="imdb">tt0133093</uniqueid>
+  <id>tt0133093</id>
+  <tmdbid>603</tmdbid>
+  <ratings>
+    <rating name="tmdb" default="true" max="10">
+      <value>8.2</value>
+      <votes>25000</votes>
+    </rating>
+  </ratings>
+  <year>1999</year>
+  <premiered>1999-03-31</premiered>
+  <runtime>136</runtime>
+  <mpaa>R</mpaa>
+  <certification>R</certification>
+  <genre>动作</genre>
+  <genre>科幻</genre>
+  <country>United States of America</country>
+  <language>English</language>
+  <language>普通话</language>
+  <studio>Village Roadshow Pictures</studio>
+  <studio>Warner Bros. Pictures</studio>
+  <tag>hacker</tag>
+  <tag>simulated reality</tag>
+  <set>
+    <name>黑客帝国（系列）</name>
+    <overview>黑客帝国三部曲。</overview>
+    <tmdbid>2344</tmdbid>
+  </set>
+  <director tmdbid="9339">Lilly Wachowski</director>
+  <director tmdbid="9340">Lana Wachowski</director>
+  <credits tmdbid="9339">Lilly Wachowski</credits>
+  <producer>Joel Silver</producer>
+  <actor>
+    <name>Keanu Reeves</name>
+    <role>Neo</role>
+    <thumb>https://image.tmdb.org/t/p/h632/keanu.jpg</thumb>
+    <profile>https://www.themoviedb.org/person/6384</profile>
+    <tmdbid>6384</tmdbid>
+    <order>0</order>
+  </actor>
+  <actor>
+    <name>Laurence Fishburne</name>
+    <role>Morpheus &amp; &lt;Captain&gt;</role>
+    <profile>https://www.themoviedb.org/person/2975</profile>
+    <tmdbid>2975</tmdbid>
+    <order>1</order>
+  </actor>
+  <dateadded>2024-02-28 17:01:01</dateadded>
+  <trailer>plugin://plugin.video.youtube/?action=play_video&amp;videoid=m8e-FF8MsqU</trailer>
+  <thumb aspect="poster">https://image.tmdb.org/t/p/original/default-poster.jpg</thumb>
+  <fanart>
+    <thumb>https://image.tmdb.org/t/p/original/default-backdrop.jpg</thumb>
+  </fanart>
+</movie>
