@@ -1,4 +1,4 @@
-module github.com/0xtaichim/mget
+module github.com/taichijma/mget
 
 go 1.22
 

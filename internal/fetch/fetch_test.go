@@ -14,10 +14,10 @@ import (
 	"testing"
 	"time"
 
-	"github.com/0xtaichim/mget/internal/apperr"
-	"github.com/0xtaichim/mget/internal/plan"
-	"github.com/0xtaichim/mget/internal/tmdb"
-	"github.com/0xtaichim/mget/internal/tmdbtest"
+	"github.com/taichijma/mget/internal/apperr"
+	"github.com/taichijma/mget/internal/plan"
+	"github.com/taichijma/mget/internal/tmdb"
+	"github.com/taichijma/mget/internal/tmdbtest"
 )
 
 // fakeSource serves tmdbtest fixtures and records calls.

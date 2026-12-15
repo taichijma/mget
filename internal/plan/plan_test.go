@@ -12,7 +12,7 @@ import (
 	"sync"
 	"testing"
 
-	"github.com/0xtaichim/mget/internal/apperr"
+	"github.com/taichijma/mget/internal/apperr"
 )
 
 // fakeDownloader writes "img:<url>" or returns a configured error per URL.

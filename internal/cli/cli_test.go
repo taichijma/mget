@@ -13,7 +13,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/0xtaichim/mget/internal/tmdbtest"
+	"github.com/taichijma/mget/internal/tmdbtest"
 )
 
 // harness runs the CLI end to end against a fake TMDB server, with an

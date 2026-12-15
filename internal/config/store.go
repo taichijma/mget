@@ -9,8 +9,8 @@ import (
 
 	"github.com/BurntSushi/toml"
 
-	"github.com/0xtaichim/mget/internal/apperr"
-	"github.com/0xtaichim/mget/internal/fsutil"
+	"github.com/taichijma/mget/internal/apperr"
+	"github.com/taichijma/mget/internal/fsutil"
 )
 
 // PathEnv overrides the config file location.

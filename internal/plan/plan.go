@@ -14,8 +14,8 @@ import (
 	"io/fs"
 	"os"
 
-	"github.com/0xtaichim/mget/internal/fsutil"
-	"github.com/0xtaichim/mget/internal/parallel"
+	"github.com/taichijma/mget/internal/fsutil"
+	"github.com/taichijma/mget/internal/parallel"
 )
 
 // FilePerm is the mode for written NFO and image files (subject to umask).

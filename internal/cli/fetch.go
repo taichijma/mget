@@ -6,10 +6,10 @@ import (
 
 	"github.com/spf13/cobra"
 
-	"github.com/0xtaichim/mget/internal/apperr"
-	"github.com/0xtaichim/mget/internal/config"
-	"github.com/0xtaichim/mget/internal/fetch"
-	"github.com/0xtaichim/mget/internal/plan"
+	"github.com/taichijma/mget/internal/apperr"
+	"github.com/taichijma/mget/internal/config"
+	"github.com/taichijma/mget/internal/fetch"
+	"github.com/taichijma/mget/internal/plan"
 )
 
 // fetchFlags are shared by `fetch movie` and `fetch tv`.

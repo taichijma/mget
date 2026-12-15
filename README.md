@@ -7,13 +7,13 @@
 需要 Go 1.22 或更新版本。可以直接安装到 `$(go env GOPATH)/bin`：
 
 ```sh
-go install github.com/0xtaichim/mget/cmd/mget@latest
+go install github.com/taichijma/mget/cmd/mget@latest
 ```
 
 也可以克隆仓库后构建，二进制文件位于 `bin/mget`：
 
 ```sh
-git clone https://github.com/0xtaichim/mget.git
+git clone https://github.com/taichijma/mget.git
 cd mget
 make build
 ```

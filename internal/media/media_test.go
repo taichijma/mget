@@ -7,7 +7,7 @@ import (
 	"runtime"
 	"testing"
 
-	"github.com/0xtaichim/mget/internal/apperr"
+	"github.com/taichijma/mget/internal/apperr"
 )
 
 func TestParseSeasonEpisode(t *testing.T) {

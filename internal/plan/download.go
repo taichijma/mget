@@ -5,9 +5,9 @@ import (
 	"errors"
 	"net/http"
 
-	"github.com/0xtaichim/mget/internal/apperr"
-	"github.com/0xtaichim/mget/internal/fsutil"
-	"github.com/0xtaichim/mget/internal/httpx"
+	"github.com/taichijma/mget/internal/apperr"
+	"github.com/taichijma/mget/internal/fsutil"
+	"github.com/taichijma/mget/internal/httpx"
 )
 
 // HTTPDownloader streams images straight to disk without buffering them.

@@ -7,7 +7,7 @@ import (
 	"os/signal"
 	"syscall"
 
-	"github.com/0xtaichim/mget/internal/cli"
+	"github.com/taichijma/mget/internal/cli"
 )
 
 // version is overridden at build time with -ldflags "-X main.version=...".

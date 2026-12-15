@@ -11,7 +11,7 @@ import (
 	"unicode"
 	"unicode/utf8"
 
-	"github.com/0xtaichim/mget/internal/tmdb"
+	"github.com/taichijma/mget/internal/tmdb"
 )
 
 const (

@@ -7,7 +7,7 @@ package config
 import (
 	"strings"
 
-	"github.com/0xtaichim/mget/internal/apperr"
+	"github.com/taichijma/mget/internal/apperr"
 )
 
 // APIKeyEnv overrides tmdb.api_key at load time. It is never persisted.

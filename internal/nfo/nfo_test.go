@@ -9,8 +9,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/0xtaichim/mget/internal/tmdb"
-	"github.com/0xtaichim/mget/internal/tmdbtest"
+	"github.com/taichijma/mget/internal/tmdb"
+	"github.com/taichijma/mget/internal/tmdbtest"
 )
 
 var update = flag.Bool("update", false, "rewrite golden files in testdata/")

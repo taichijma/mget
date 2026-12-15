@@ -8,7 +8,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/0xtaichim/mget/internal/apperr"
+	"github.com/taichijma/mget/internal/apperr"
 )
 
 func mustKey(t *testing.T, name string) Key {

@@ -11,8 +11,8 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/0xtaichim/mget/internal/apperr"
-	"github.com/0xtaichim/mget/internal/httpx"
+	"github.com/taichijma/mget/internal/apperr"
+	"github.com/taichijma/mget/internal/httpx"
 )
 
 // DefaultBaseURL is the TMDB v3 API root.

@@ -3,8 +3,8 @@ package cli
 import (
 	"github.com/spf13/cobra"
 
-	"github.com/0xtaichim/mget/internal/apperr"
-	"github.com/0xtaichim/mget/internal/tmdb"
+	"github.com/taichijma/mget/internal/apperr"
+	"github.com/taichijma/mget/internal/tmdb"
 )
 
 // searchOutput is the `mget search` JSON schema.

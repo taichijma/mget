@@ -12,7 +12,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/0xtaichim/mget/internal/apperr"
+	"github.com/taichijma/mget/internal/apperr"
 )
 
 // recordSleep returns a Sleep func that records delays instead of waiting.

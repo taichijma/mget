@@ -13,11 +13,11 @@ import (
 	"strings"
 	"time"
 
-	"github.com/0xtaichim/mget/internal/media"
-	"github.com/0xtaichim/mget/internal/nfo"
-	"github.com/0xtaichim/mget/internal/parallel"
-	"github.com/0xtaichim/mget/internal/plan"
-	"github.com/0xtaichim/mget/internal/tmdb"
+	"github.com/taichijma/mget/internal/media"
+	"github.com/taichijma/mget/internal/nfo"
+	"github.com/taichijma/mget/internal/parallel"
+	"github.com/taichijma/mget/internal/plan"
+	"github.com/taichijma/mget/internal/tmdb"
 )
 
 // originalTitleLanguage is the language whose episode titles fill

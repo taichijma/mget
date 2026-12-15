@@ -15,10 +15,10 @@ import (
 
 	"github.com/spf13/cobra"
 
-	"github.com/0xtaichim/mget/internal/apperr"
-	"github.com/0xtaichim/mget/internal/config"
-	"github.com/0xtaichim/mget/internal/httpx"
-	"github.com/0xtaichim/mget/internal/tmdb"
+	"github.com/taichijma/mget/internal/apperr"
+	"github.com/taichijma/mget/internal/config"
+	"github.com/taichijma/mget/internal/httpx"
+	"github.com/taichijma/mget/internal/tmdb"
 )
 
 // Env is everything the CLI takes from the outside world. Tests construct it

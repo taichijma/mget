@@ -7,9 +7,9 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/0xtaichim/mget/internal/apperr"
-	"github.com/0xtaichim/mget/internal/tmdb"
-	"github.com/0xtaichim/mget/internal/tmdbtest"
+	"github.com/taichijma/mget/internal/apperr"
+	"github.com/taichijma/mget/internal/tmdb"
+	"github.com/taichijma/mget/internal/tmdbtest"
 )
 
 func newClient(t *testing.T, s tmdb.Settings) (*tmdb.Client, *tmdbtest.Server) {
