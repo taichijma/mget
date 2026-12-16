@@ -1,0 +1,36 @@
+{
+  "id": 1396,
+  "name": "绝命毒师",
+  "original_name": "Breaking Bad",
+  "overview": "一位高中化学老师被诊断出癌症后，开始制毒。",
+  "first_air_date": "2008-01-20",
+  "status": "Ended",
+  "original_language": "en",
+  "poster_path": "/show-poster.jpg",
+  "backdrop_path": "/show-backdrop.jpg",
+  "vote_average": 8.9,
+  "vote_count": 15000,
+  "episode_run_time": [45, 47],
+  "genres": [{"id": 18, "name": "剧情"}],
+  "production_companies": [{"id": 11073, "name": "Sony Pictures Television Studios"}],
+  "origin_country": ["US"],
+  "networks": [{"id": 174, "name": "AMC"}],
+  "seasons": [
+    {"season_number": 0, "name": "特别篇", "poster_path": "/season0.jpg"},
+    {"season_number": 1, "name": "第 1 季", "poster_path": "/season1.jpg"},
+    {"season_number": 2, "name": "第 2 季", "poster_path": null}
+  ],
+  "credits": {
+    "cast": [{"id": 17419, "name": "Bryan Cranston", "character": "Walter White", "order": 0, "profile_path": "/bryan.jpg"}],
+    "crew": [{"id": 66633, "name": "Vince Gilligan", "job": "Executive Producer"}]
+  },
+  "videos": {"results": [{"key": "HhesaQXLuRY", "site": "YouTube", "type": "Teaser"}]},
+  "images": {
+    "posters": [{"file_path": "/show-poster-zh.jpg", "width": 1000, "vote_average": 5.0, "iso_639_1": "zh"}],
+    "backdrops": [],
+    "logos": [{"file_path": "/show-logo.png", "width": 500, "vote_average": 4.0, "iso_639_1": "en"}]
+  },
+  "content_ratings": {"results": [{"iso_3166_1": "DE", "rating": "16"}, {"iso_3166_1": "US", "rating": "TV-MA"}]},
+  "external_ids": {"imdb_id": "tt0903747", "tvdb_id": 81189},
+  "keywords": {"results": [{"id": 1, "name": "drug dealer"}]}
+}

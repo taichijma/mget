@@ -4,10 +4,10 @@ set -euo pipefail
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 cd "$ROOT"
 
-echo "==> cargo build --release"
-cargo build --release
+echo "==> make build"
+make build
 
-BIN="target/release/mget"
+BIN="bin/mget"
 if [[ ! -f "$BIN" ]]; then
   echo "error: missing $BIN after build" >&2
   exit 1

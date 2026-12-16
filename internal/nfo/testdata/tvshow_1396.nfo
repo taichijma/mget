@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<tvshow>
+  <title>绝命毒师</title>
+  <originaltitle>Breaking Bad</originaltitle>
+  <showtitle>绝命毒师</showtitle>
+  <plot>一位高中化学老师被诊断出癌症后，开始制毒。</plot>
+  <year>2008</year>
+  <ratings>
+    <rating name="tmdb" default="true" max="10">
+      <value>8.9</value>
+      <votes>15000</votes>
+    </rating>
+  </ratings>
+  <thumb aspect="poster">https://image.tmdb.org/t/p/original/show-poster.jpg</thumb>
+  <namedseason number="0">特别篇</namedseason>
+  <namedseason number="1">第 1 季</namedseason>
+  <namedseason number="2">第 2 季</namedseason>
+  <thumb aspect="poster" season="0" type="season">https://image.tmdb.org/t/p/original/season0.jpg</thumb>
+  <thumb aspect="poster" season="1" type="season">https://image.tmdb.org/t/p/original/season1.jpg</thumb>
+  <fanart>
+    <thumb>https://image.tmdb.org/t/p/original/show-backdrop.jpg</thumb>
+  </fanart>
+  <mpaa>TV-MA</mpaa>
+  <certification>TV-MA</certification>
+  <episodeguide>
+    <url>http://api.themoviedb.org/3/tv/1396?language=en</url>
+  </episodeguide>
+  <id>81189</id>
+  <imdbid>tt0903747</imdbid>
+  <tmdbid>1396</tmdbid>
+  <uniqueid type="tmdb" default="true">1396</uniqueid>
+  <uniqueid type="imdb">tt0903747</uniqueid>
+  <uniqueid type="tvdb">81189</uniqueid>
+  <premiered>2008-01-20</premiered>
+  <status>Ended</status>
+  <runtime>45</runtime>
+  <genre>剧情</genre>
+  <studio>AMC</studio>
+  <studio>Sony Pictures Television Studios</studio>
+  <country>US</country>
+  <tag>drug dealer</tag>
+  <producer>Vince Gilligan</producer>
+  <actor>
+    <name>Bryan Cranston</name>
+    <role>Walter White</role>
+    <thumb>https://image.tmdb.org/t/p/h632/bryan.jpg</thumb>
+    <profile>https://www.themoviedb.org/person/17419</profile>
+    <tmdbid>17419</tmdbid>
+    <order>0</order>
+  </actor>
+  <trailer>plugin://plugin.video.youtube/?action=play_video&amp;videoid=HhesaQXLuRY</trailer>
+  <dateadded>2024-02-28 17:01:01</dateadded>
+</tvshow>

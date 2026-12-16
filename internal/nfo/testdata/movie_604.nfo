@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<movie>
+  <title>黑客帝国2：重装上阵</title>
+  <originaltitle>The Matrix Reloaded</originaltitle>
+  <uniqueid type="tmdb" default="true">604</uniqueid>
+  <tmdbid>604</tmdbid>
+  <ratings>
+    <rating name="tmdb" default="true" max="10">
+      <value>0.0</value>
+      <votes>0</votes>
+    </rating>
+  </ratings>
+  <year>2003</year>
+  <premiered>2003-05-15</premiered>
+  <dateadded>2024-02-28 17:01:01</dateadded>
+</movie>

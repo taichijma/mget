@@ -1,0 +1,7 @@
+{
+  "poster_path": "/season2.jpg",
+  "images": {"posters": []},
+  "episodes": [
+    {"id": 62092, "name": "七十三万七", "overview": "", "episode_number": 1, "season_number": 2, "air_date": "2009-03-08", "still_path": "/s02e01.jpg", "vote_average": 8.1, "vote_count": 50, "runtime": 47, "crew": [], "guest_stars": []}
+  ]
+}
